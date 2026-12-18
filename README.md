@@ -1,13 +1,13 @@
-<h1 align="center">Hi 👋, I'm Nikhil H P</h1>
+<h1 align="center">Hi 👋, I'm Nikhil </h1>
 <h3 align="center">Full-stack developer crafting seamless digital experiences through code and creativity.</h2>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nikhil-works&label=Profile%20views&color=0e75b6&style=flat" alt="nikhil-works" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nikhil-works" alt="nikhil-works" /></a> </p>
 
-- 🔭 I’m currently working on **FRIDAY – AI Desktop Assistant**
+- 🔭 I’m currently working on **FRIDAY – AI  Agent**
 
-- 🌱 I’m currently learning **Agentic AI & docker.**
+- 🌱 I’m currently learning **System design  & docker.**
 
 - 💬 Ask me about **💻 Full-Stack Development 🤖 AI & Automation ⚙️ Backend Development 🗄️ Node.js & PostgreSQL 🚀 Building AI-Powered Applications 🌐 Web Development & System Design**
 
