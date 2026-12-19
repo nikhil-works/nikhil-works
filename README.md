@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **System design  & docker.**
 
-- 💬 Ask me about **💻 Full-Stack Development 🤖 AI & Automation ⚙️ Backend Development 🗄️ Node.js & PostgreSQL 🚀 Building AI-Powered Applications 🌐 Web Development & System Design**
+- 💬 Ask me about **💻 Full-Stack Development 🗄️ Node.js & PostgreSQL 
 
 - 📫 How to reach me **nikhilsgr96964@gmail.com**
 
